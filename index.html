@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI ทำนายปริมาณน้ำในขวด</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>💧 AI ทำนายปริมาณน้ำในขวด</h1>
+    <p>เลือกรูปภาพจากเครื่องเพื่อวิเคราะห์</p>
+
+    <input type="file" id="imageUpload" accept="image/*" onchange="predictImage(event)">
+
+    <!-- 🔥 รูปตัวอย่างที่ผู้ใช้เลือก -->
+    <div id="image-box">
+      <img id="preview" />
+    </div>
+
+    <!-- 🔥 ผลลัพธ์ -->
+    <div id="result-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
